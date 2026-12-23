@@ -235,7 +235,29 @@ All analytical figures are automatically exported at `300 DPI` for academic post
 | `7_model_benchmark_radar.png` | Polar Multi-Model Radar Chart | Compares all 5 models across normalized R<sup>2</sup>, RMSE, MAE, and training speed |
 
 ---
+### Dhaka wind pollution rose
+<img width="1368" height="999" alt="1_dhaka_wind_pollution_rose" src="https://github.com/user-attachments/assets/c243c274-1658-4672-b5a8-b5f25004cd76" />
 
+### Compound hazard KDE
+<img width="1468" height="1212" alt="2_compound_hazard_kde" src="https://github.com/user-attachments/assets/42dafd75-2e93-40b8-b619-131ecc532fe3" />
+
+### Weather toxin clustermap
+<img width="1606" height="1366" alt="3_weather_toxin_clustermap" src="https://github.com/user-attachments/assets/ed345988-4657-4b0c-a2d3-6ad302720be2" />
+
+### LEI forecast chart
+<img width="1817" height="774" alt="4_lei_forecast_fan_chart" src="https://github.com/user-attachments/assets/726baafa-187a-4f2d-907f-a719f6a86259" />
+
+### SHAP beeswarm
+<img width="1418" height="894" alt="5_shap_beeswarm" src="https://github.com/user-attachments/assets/10b9cf36-4779-4622-9c24-ed6eae1f10ad" />
+
+### SHAP waterfall extreme days
+<img width="1252" height="923" alt="6_shap_waterfall_extreme_day" src="https://github.com/user-attachments/assets/d5c62ca4-2e21-469d-aeeb-0806afca6505" />
+
+### Model benchmark radar
+<img width="1530" height="1026" alt="7_model_benchmark_radar" src="https://github.com/user-attachments/assets/2dbca2a7-dc26-4aa5-89b5-b046d2a98e19" />
+
+
+---
 ## 9. Repository Structure & Quick Start
 
 ```text
@@ -265,7 +287,10 @@ ToxiWeather-BD-DL-XAI/
 3. Execute **Cell 7** to launch the interactive **Gradio + Plotly** dashboard and obtain a live public `gradio.live` link.
 
 ---
+###   Compound Heat & Toxic Hazard Intelligence Live WebUI using Gradio
+<img width="1920" height="1080" alt="Screenshot (5316)" src="https://github.com/user-attachments/assets/9a3fffe5-3a9e-4ef2-89f9-09d98bc4a8b2" />
 
+---
 ## 10. Production Deployment Roadmap
 
 * **Serverless Web Deployment (Vercel + ONNX):** Export the trained Keras model to **ONNX** (`tf2onnx`) for lightweight inference via `onnxruntime` inside a Vercel FastAPI serverless function paired with a React/Next.js frontend.
