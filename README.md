@@ -1,6 +1,6 @@
-# ToxiWeather-BD-DL-XAI
+# ToxiWeather-BD-DL-XAI Framework
 
-**A Physics-Informed Deep Learning & Explainable AI (XAI) Framework for Compound Weather–Toxicity Forecasting in Bangladesh**
+**Physics-informed Deep Learning & Explainable AI (XAI) framework for forecasting compound heatwave and toxic air pollution hazards in Bangladesh using 1D-CNN + BiLSTM + Self-Attention, Monte Carlo Dropout, SHAP, and an interactive Plotly/Gradio simulator.**
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-FF6F00?logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
@@ -25,7 +25,7 @@
 8. [Publication-Grade Visualization Suite (300 DPI)](#8-publication-grade-visualization-suite-300-dpi)
 9. [Repository Structure & Quick Start](#9-repository-structure--quick-start)
 10. [Production Deployment Roadmap](#10-production-deployment-roadmap)
-11. [Data Attribution, License & Citation](#11-data-attribution-license--citation)
+11. [Data Attribution, Author & Citation](#11-data-attribution-author--citation)
 
 ---
 
@@ -165,9 +165,10 @@ $$
 
 Calibrated **80%** and **95%** prediction confidence intervals are then constructed as:
 
-$$
-\text{CI}_{80\%} = \hat{\mu}_h \pm 1.28\,\hat{\sigma}_h, \qquad \text{CI}_{95\%} = \hat{\mu}_h \pm 1.96\,\hat{\sigma}_h
-$$
+```math
+\mathrm{CI}_{80\%} = \hat{\mu}_h \pm 1.28\,\hat{\sigma}_h, \quad \mathrm{CI}_{95\%} = \hat{\mu}_h \pm 1.96\,\hat{\sigma}_h
+```
+
 
 ---
 
@@ -183,11 +184,11 @@ $$
 
 | Model | Paradigm | RMSE | MAE | R<sup>2</sup> Score | Training Time (s) |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| Random Forest | Bagging Ensemble | — | — | — | — |
-| XGBoost | Gradient Boosting | — | — | — | — |
-| LightGBM | Leaf-wise Boosting | — | — | — | — |
-| CatBoost | Oblivious Trees | — | — | — | — |
-| **Hybrid CNN-BiLSTM-Attention (Ours)** | **Deep Learning (7-Day)** | **—** | **—** | **—** | **—** |
+| Random Forest | Bagging Ensemble | 4.1775 | 3.2191 | 0.8037 | 2.2667 |
+| XGBoost | Gradient Boosting | 4.2679 | 3.2689 | 0.7951 | 1.3569 |
+| LightGBM | Leaf-wise Boosting | 4.2883 | 3.2026 | 0.7931 | 0.2505 |
+| CatBoost | Oblivious Trees | 4.2059 | 3.121 | 0.801 | 3.0481 |
+| **Hybrid CNN-BiLSTM-Attention (Ours)** | **Deep Learning (7-Day)** | **6.8008** | **5.0457** | **0.5120** | **30.3823** |
 
 ---
 
@@ -239,8 +240,8 @@ All analytical figures are automatically exported at `300 DPI` for academic post
 
 ```text
 ToxiWeather-BD-DL-XAI/
-├── ToxiWeather_BD_DL_XAI.ipynb     # End-to-end 7-cell Google Colab research notebook
-├── figures/                        # Auto-generated 300-DPI publication figures
+├── ToxiWeather_BD_DL_XAI.ipynb           # End-to-end 7-cell Google Colab research notebook
+├── figures/                              # Auto-generated 300-DPI publication figures
 │   ├── 1_dhaka_wind_pollution_rose.png
 │   ├── 2_compound_hazard_kde.png
 │   ├── 3_weather_toxin_clustermap.png
@@ -248,8 +249,8 @@ ToxiWeather-BD-DL-XAI/
 │   ├── 5_shap_beeswarm.png
 │   ├── 6_shap_waterfall_extreme_day.png
 │   └── 7_model_benchmark_radar.png
-├── LICENSE                         # MIT License
-└── README.md                       # Complete technical documentation
+├── LICENSE                              # MIT License
+└── README.md                            # Complete technical documentation
 ```
 
 ### Running in Google Colab
@@ -273,28 +274,14 @@ ToxiWeather-BD-DL-XAI/
 
 ---
 
-## 11. Data Attribution, License & Citation
+## 11. Data Attribution, Author & Citation
 
 ### Data Attribution
 Meteorological and air quality datasets are retrieved via [Open-Meteo](https://open-meteo.com/) and the Copernicus Atmosphere Monitoring Service (CAMS) under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license.
 
-### License
-This project's source code is distributed under the **MIT License**. See [LICENSE](LICENSE) for full terms.
-
 ### Author & Citation
 **Md. Shihab Sikder**  
-Department of Computer Science & Engineering, Daffodil Institute of IT (DIIT), Dhaka, Bangladesh  
+Department of Computer Science & Engineering, 
+Daffodil Institute of IT (DIIT), 
+Dhaka, Bangladesh  
 GitHub: [@mdshihab56](https://github.com/mdshihab56)
-
-If you use this framework, equations, or codebase in your research, please cite:
-
-```bibtex
-@misc{sikder2026toxiweatherbd,
-  author       = {Sikder, Md. Shihab},
-  title        = {ToxiWeather-BD-DL-XAI: A Physics-Informed Deep Learning and Explainable AI Framework for Compound Weather-Toxicity Forecasting in Bangladesh},
-  year         = {2026},
-  publisher    = {GitHub},
-  journal      = {GitHub repository},
-  howpublished = {\url{https://github.com/mdshihab56/ToxiWeather-BD-DL-XAI}}
-}
-```
