@@ -31,7 +31,7 @@
 
 ## 1. Executive Summary & Problem Statement
 
-In Bangladesh—particularly across the Dhaka–Gazipur–Narayanganj industrial corridor—extreme meteorological stress and severe air pollution do not occur independently. During winter, atmospheric temperature inversions and low wind speeds trap brick-kiln and vehicular emissions (PM<sub>2.5</sub>, NO<sub>2</sub>, SO<sub>2</sub>). During the pre-monsoon season, extreme **wet-bulb heatwaves** overlap with elevated particulate and ozone loads, impairing human thermoregulation while simultaneously triggering acute cardiopulmonary inflammation.
+In Bangladesh, particularly across the Dhaka–Gazipur–Narayanganj industrial corridor, extreme meteorological stress and severe air pollution do not occur independently. During winter, atmospheric temperature inversions and low wind speeds trap brick-kiln and vehicular emissions (PM<sub>2.5</sub>, NO<sub>2</sub>, SO<sub>2</sub>). During the pre-monsoon season, extreme **wet-bulb heatwaves** overlap with elevated particulate and ozone loads, impairing human thermoregulation while simultaneously triggering acute cardiopulmonary inflammation.
 
 Conventional forecasting systems predict **Air Quality Index (AQI)** or **ambient temperature** in isolation, missing the non-linear compounding risk to human life.
 
@@ -46,7 +46,7 @@ Conventional forecasting systems predict **Air Quality Index (AQI)** or **ambien
 
 ## 2. Mathematical Formulation
 
-### 2.1 Wet-Bulb Temperature (T<sub>w</sub>) — Stull's Formula
+### 2.1 Wet-Bulb Temperature (T<sub>w</sub>) - Stull's Formula
 Ambient air temperature (T) alone underestimates lethal heat stress in humid tropical climates like Bangladesh. We compute **Wet-Bulb Temperature (T<sub>w</sub>)** in °C from dry-bulb temperature T (°C) and relative humidity RH (%) using Stull's empirical equation:
 
 $$
@@ -91,8 +91,8 @@ $$
 
 ### 3.1 Automated Multi-API Ingestion
 The pipeline programmatically fetches and merges hourly time-series data with zero API keys required:
-* **Meteorology:** Open-Meteo Historical Archive API (ERA5 Reanalysis) — `temperature_2m`, `relative_humidity_2m`, `dew_point_2m`, `surface_pressure`, `wind_speed_10m`, `wind_direction_10m`, `precipitation`.
-* **Air Quality:** Open-Meteo Air Quality API (Copernicus CAMS Global) — `pm2_5`, `pm10`, `nitrogen_dioxide`, `sulphur_dioxide`, `carbon_monoxide`, `ozone`, `us_aqi`.
+* **Meteorology:** Open-Meteo Historical Archive API (ERA5 Reanalysis) - `temperature_2m`, `relative_humidity_2m`, `dew_point_2m`, `surface_pressure`, `wind_speed_10m`, `wind_direction_10m`, `precipitation`.
+* **Air Quality:** Open-Meteo Air Quality API (Copernicus CAMS Global) - `pm2_5`, `pm10`, `nitrogen_dioxide`, `sulphur_dioxide`, `carbon_monoxide`, `ozone`, `us_aqi`.
 * **Alignment & Imputation:** Inner join on `Asia/Dhaka` timestamps followed by time-weighted linear interpolation (`interpolate(method="time")`).
 
 ### 3.2 Daily Peak-Hazard Aggregation
