@@ -1,4 +1,6 @@
 # ToxiWeather-BD-DL-XAI Framework
+<img width="1278" height="640" alt="Toxi Weather BD DL XAI Framework (72dpi)" src="https://github.com/user-attachments/assets/26f35e4a-05e7-4f56-ad1a-5f214ae84826" />
+
 
 **Physics-informed Deep Learning & Explainable AI (XAI) framework for forecasting compound heatwave and toxic air pollution hazards in Bangladesh using 1D-CNN + BiLSTM + Self-Attention, Monte Carlo Dropout, SHAP, and an interactive Plotly/Gradio simulator.**
 
