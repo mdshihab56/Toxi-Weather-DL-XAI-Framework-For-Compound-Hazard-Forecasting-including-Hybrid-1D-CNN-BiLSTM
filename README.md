@@ -276,6 +276,10 @@ ToxiWeather-BD-DL-XAI/
 ├── LICENSE                              # MIT License
 └── README.md                            # Complete technical documentation
 ```
+---
+### Data Flow & Processing Diagram
+<img width="5668" height="5324" alt="mdshihab56-toxi-weather-dl-xai-framework-for-compound-hazard-forecasting-including-hybrid-1d-cnn-bilstm-diagram (1)" src="https://github.com/user-attachments/assets/1ead21aa-2bdd-46dc-bbb8-c9c9e3f06c5c" />
+
 
 ### Running in Google Colab
 1. Open `ToxiWeather_BD_DL_XAI.ipynb` in **Google Colab** (CPU or T4 GPU runtime).
